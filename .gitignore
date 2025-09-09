@@ -1,0 +1,6 @@
+/venv
+*.mp3
+__pycache__
+conversations.db
+/chroma_db
+.env
